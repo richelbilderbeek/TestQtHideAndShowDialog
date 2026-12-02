@@ -2,7 +2,7 @@
 site_name = "TestQtHideAndShowDialog"
 site_url = "https://richelbilderbeek.github.io/TestQtHideAndShowDialog/"
 repo_url = "https://github.com/richelbilderbeek/TestQtHideAndShowDialog"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
