@@ -8,5 +8,4 @@ TestQtHideAndShowDialog is one of [Richèl Bilderbeek's testing tools](https://r
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestQtHideAndShowDialog)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
